@@ -3,7 +3,7 @@ First thing's first, let's discuss the program itself, then we will get to each 
 
 If you would like to fully close it, then right-click the tray icon and exit. If you want to bring the program back up, then double click the tray icon, or right-click it and choose "Modify Filter".
 
-In the directory alongside the program, you should find a configuration file that you can tweak if you like, but this is discussed in greater detail on other wiki pages. There might also be an error log if something bad has happened. If you do report any bugs or issues to the [issue tracker](https://github.com/Arsonide/VoxLotus/issues), which is a _**very good thing that cool people do**_, then please include this log if you get the chance.
+In the directory alongside the program, you should find a configuration file that you can tweak if you like, but this is discussed in greater detail on other wiki pages **on the sidebar to the right**. There might also be an error log if something bad has happened. If you do report any bugs or issues to the [issue tracker](https://github.com/Arsonide/VoxLotus/issues), which is a _**very good thing that cool people do**_, then please include this log if you get the chance.
 
 Alright, on to the meat of the program - the tabs themselves.
 
