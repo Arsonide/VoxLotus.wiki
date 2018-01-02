@@ -45,4 +45,6 @@ The section of this file that you are interested in is the "Entries" list. I wil
 
 * **EntryInterest**: This is whether the item is checked, unchecked, or "dot checked" in the program. In most instances, you will not need to worry about this, as the program will add it automatically.
 
+* **TediousTag**: This is a hidden setting, that doesn't appear by default and isn't in the examples above. It is gone over in more detail in the guide for [configuring tedious missions](https://github.com/Arsonide/VoxLotus/wiki/Configuring-Tedious-Missions) but the idea is that it allows you to change what is considered tedious for this reward.
+
 Now that you know what all the settings do, you should be able to rather easily add new entries to this list. Just keep an eye on proper JSON formatting.
