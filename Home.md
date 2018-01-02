@@ -1,4 +1,4 @@
-# Program
+# Using Vox Lotus
 First thing's first, let's discuss the program itself, then we will get to each individual tab. Vox Lotus has many active status indicators in the main tab if you do have it open, but it is primarily designed to sit in your tray and provide you with notifications. That said, if you close the window, then by default it minimizes to your tray.
 
 If you would like to fully close it, then right-click the tray icon and exit. If you want to bring the program back up, then double click the tray icon, or right-click it and choose "Modify Filter".
