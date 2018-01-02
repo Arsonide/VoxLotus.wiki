@@ -1,4 +1,3 @@
-# Adding Planets and Rewards
 Vox Lotus allows you to easily add new planets or rewards as Digital Extremes adds them to Warframe. I'll do this periodically with new releases, but if you would like to do it yourself (or tweak existing entries) then this page will help you do so. Please note that this subject is slightly advanced.
 
 First of all, all configuration happens in "config.json" which should be in the directory that Vox Lotus is in. If this file is not present, then either redownload the program, or run it which will generate a blank configuration file.
