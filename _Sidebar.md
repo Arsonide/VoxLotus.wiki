@@ -1,0 +1,5 @@
+1.[Using Vox Lotus](https://github.com/Arsonide/VoxLotus/wiki)
++ [Configuring Settings](https://github.com/Arsonide/VoxLotus/wiki/Configuring-Settings)
++ [Configuring Tedious Missions](https://github.com/Arsonide/VoxLotus/wiki/Configuring-Tedious-Missions)
++ [Adding Planets and Rewards](https://github.com/Arsonide/VoxLotus/wiki/Adding-Planets-and-Rewards)
++ [Adding Pluralizations](https://github.com/Arsonide/VoxLotus/wiki/Adding-Pluralizations)
