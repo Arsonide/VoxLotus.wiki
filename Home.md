@@ -21,6 +21,8 @@ On the bottom, you have several options:
 * **Cetus Notifications**: This will notify you when day or night cycles begin and end on Cetus. The time remaining in the cycle is shown to the left of the currently active cycle.
 * **Earth Notifications**: This will notify you when day or night cycles begin and end on Earth. The time remaining in the cycle is shown to the left of the currently active cycle.
 
+> **Cetus Fishertenno**: If you are using the Cetus notifications to fish, please note that the timer is set to start night as the Eidolon spawns, and end night as the Eidolon despawns. Night fish appear immediately with the Eidolon, but day fish appear about 5-7 minutes after the Eidolon despawns. Have fun!
+
 # Log Tab
 ![wa](https://i.imgur.com/mw0od7l.png)
 
@@ -50,12 +52,18 @@ Most of them contain what you would expect them to contain. The "Other" tab is a
 
 To put this into practice, looking at the screenshot above, you can see that I always want to know about alerts for Nitain Extract and Oxium, but I'm only interested in missions for Void Traces if they are quick, and I'm never interested in alerts for Nano Spores.
 
+To help with rapidly configuring lots of items, you can right click the currently selected tab's header, and there are options to check, uncheck, or dot every single item on that tab. Note that using these will overwrite any previous settings those items had.
+
 # Planet Tab
 ![wa](https://i.imgur.com/IH5QI1a.png)
 
 The planet tab is a bit special, because it controls _where_ you want to do operations, rather than what rewards you want from them. Perhaps you haven't unlocked all the planets yet and want to uncheck some of them. This is fairly self-explanatory. The main thing to note here is that these checkboxes also have the same three states as rewards, and they function the same. So if you don't mind missions on Eris, but don't want them to be endless because you hate Infested Survival, then you can "dot" Eris here, and it will behave as you imagine it would.
 
 # Other Tab
-![wa](https://i.imgur.com/vqAFWUn.png)
+![wa](https://i.imgur.com/O7Y04sN.png)
 
-The other tab is similar to a reward tab, but right now it doesn't show much as you can see. What is here, is credits and endo at the bottom. The three state checkbox functions exactly the same here, except it's a bit stricter than usual as mentioned. You can also set the minimum amount of credits or endo you want to be notified about. Also of note on this screen is the special search box. This allows you to search for special keywords and receive alerts for them, and it supports wildcards and regular expressions if you want to get fancy with it.
+The other tab is similar to a reward tab, but right now it doesn't show much as you can see. What is here, is credits and endo at the bottom. The three state checkbox functions exactly the same here, except it's a bit stricter than usual as mentioned. You can also set the minimum amount of credits or endo you want to be notified about.
+
+Just above those you'll notice "Undefined Items". If this is checked, it will catch any rewards that are not configured with entries, and attempt to show notifications for them. This is useful if a new item is added to the game, or a special reward is given out such as a riven mod.
+
+Also of note on this screen is the special search box. This allows you to search for special keywords and receive alerts for them, and it supports wildcards and regular expressions if you want to get fancy with it.
