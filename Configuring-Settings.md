@@ -9,7 +9,11 @@ The section you are looking for is, sure enough, "Settings". It is at the very t
     "PopUpInGame": "Unchecked",
     "PopUpOutOfGame": "Checked",
     "SpeakInGame": "Checked",
-    "SpeakOutOfGame": "Checked",
+    "SpeakOutOfGame": "Unchecked",
+    "OperationBriefingsAllowed": true,
+    "ResetBriefingsAllowed": false,
+    "CyclicBriefingsAllowed": true,
+    "ExtractorBriefingsAllowed": true,
     "WarningTimeAllowed": true,
     "WarningTimeAmount": 10.0,
     "DailyResets": "Checked",
@@ -18,6 +22,8 @@ The section you are looking for is, sure enough, "Settings". It is at the very t
     "CetusNightNotifications": "Checked",
     "EarthDayNotifications": "Unchecked",
     "EarthNightNotifications": "Unchecked",
+    "UndefinedInterest": 0,
+    "UndefinedTediousTag": "Default",
     "CreditsInterest": 2,
     "CreditsAmount": 12500.0,
     "CreditsTediousTag": "Credits",
@@ -27,4 +33,10 @@ The section you are looking for is, sure enough, "Settings". It is at the very t
     "CustomSearch": "Comma separated reward names - supports exact names, wildcards, and regular expressions."
   },
 ~~~~
-Most of these are self explanatory. For now, the warning time settings are not available in the program. Turn these settings off if you don't want warnings ten minutes prior to a timer changing over, or adjust them if you want warnings 30 minutes ahead of time instead, for example.
+Most of these are self explanatory. For now, there are a few that do not appear as options within the program itself:
+* **OperationBriefingsAllowed**: Should the program let you know how many invasions and alerts match your filters as it starts up?
+* **ResetBriefingsAllowed**: Should the program let you know about the status of daily standing and mission resets as it starts up?
+* **CyclicBriefingsAllowed**: Should the program let you know about day/night cycles as it starts up?
+* **ExtractorBriefingsAllowed**: Should the program let you know about active extractors as it starts up?
+* **WarningTimeAllowed**: Should the program give you warnings prior to a timed event, like a daily reset, or a day ending?
+* **WarningTimeAmount**: How much warning should it give you?
