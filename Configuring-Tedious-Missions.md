@@ -93,4 +93,4 @@ Every entry has a hidden setting called "TediousTag". Simply set that to the nam
       "TediousTag": "Traces"
     },
 ~~~~
-It's easy as that. Also note that if you'd like to tag credits or endo, there are two settings up in the top in the settings section: "CreditsTediousTag" and "EndoTediousTag" respectively.
+It's easy as that. Also note that if you'd like to tag credits, endo, or blanket tag all undefined items with no configured entries, there are three settings up in the top in the settings section: "CreditsTediousTag", "EndoTediousTag", and "UndefinedTediousTag" respectively.
