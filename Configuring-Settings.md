@@ -16,6 +16,9 @@ The section you are looking for is, sure enough, "Settings". It is at the very t
     "ExtractorBriefingsAllowed": true,
     "WarningTimeAllowed": true,
     "WarningTimeAmount": 10.0,
+    "EnableDebugLog": false,
+    "RelevantPrefix": "[",
+    "RelevantSuffix": "]",
     "DailyResets": "Checked",
     "MissionResets": "Checked",
     "CetusDayNotifications": "Checked",
@@ -40,3 +43,7 @@ Most of these are self explanatory. For now, there are a few that do not appear 
 * **ExtractorBriefingsAllowed**: Should the program let you know about active extractors as it starts up?
 * **WarningTimeAllowed**: Should the program give you warnings prior to a timed event, like a daily reset, or a day ending?
 * **WarningTimeAmount**: How much warning should it give you?
+* **EnableDebugLog**: This is mainly for internal use, but if you are having a problem and reporting an issue, flipping this to true might help. It dumps all notifications to a "debug.log" file with timestamps to help figure out weird bugs that may be happening. It is not meant to be on all the time.
+* **RelevantPrefix & RelevantSuffix**: These are used to mark the specific reward that caused an operation to get flagged as "relevant". If you want this to be something other than brackets, you can configure that here. If you don't like this feature, you can set these to empty quotes to disable it.
+
+You may notice a few other settings here related to extractors or "cyclic anchors". These are used internally by the program to do things like keep track of extractor progress while the program is off, so don't worry about them too much.
