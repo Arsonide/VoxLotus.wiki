@@ -10,7 +10,9 @@ Alright, on to the meat of the program - the tabs themselves.
 # Main Tab
 ![wa](https://i.imgur.com/wSUzloX.png)
 
-The main tab serves two purposes: it gives you the current state of the game, and it allows you to choose certain settings. The large area on the top will only show operations that are active and that match your filters. This includes alerts as well as invasions. It also shows how these operations are progressing over time. When an operation expires or completes, it will disappear from this tab but will remain in the log.
+The main tab serves two purposes: it gives you the current state of the game, and it allows you to choose certain settings.
+
+The large area on the top will only show operations that are active and that match your filters. This includes alerts as well as invasions. It also shows how these operations are progressing over time. When an operation expires or completes, it will disappear from this tab but will remain in the log. Rewards shown in brackets are the ones that matched your filters, flagging this operation as important.
 
 On the bottom, you have several options:
 * **Popup Options**: These allow you to control whether there are tray "toast" notifications. You can control whether these appear when you are playing or not playing.
@@ -26,7 +28,7 @@ On the bottom, you have several options:
 # Log Tab
 ![wa](https://i.imgur.com/QQoVyps.png)
 
-The log tab displays all operations that have occurred, even if they didn't match your filters. If an operation did not match your filters, it will be shown slightly faded out. Keep in mind that the program tracks these things in real time, so the log cannot show things that happen, for example, while your computer is asleep.
+The log tab displays all operations that have occurred, even if they didn't match your filters. If an operation did not match your filters, it will be shown slightly faded out. As with the main tab, rewards matching your filters are shown in brackets. Keep in mind that the program tracks these things in real time, so the log cannot show things that happen, for example, while your computer is asleep.
 
 There is a button below the log to clear it if it does get unwieldily large.
 
