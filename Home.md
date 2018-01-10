@@ -26,7 +26,7 @@ On the bottom, you have several options:
 # Log Tab
 ![wa](https://i.imgur.com/QQoVyps.png)
 
-The log tab displays all operations that have occurred, even if they didn't match your filters. The operations that did match your filters will be shown in bold. Keep in mind that the program tracks these things in real time, so the log cannot show things that happen, for example, while your computer is asleep.
+The log tab displays all operations that have occurred, even if they didn't match your filters. If an operation did not match your filters, it will be shown slightly faded out. Keep in mind that the program tracks these things in real time, so the log cannot show things that happen, for example, while your computer is asleep.
 
 There is a button below the log to clear it if it does get unwieldily large.
 
